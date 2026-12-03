@@ -1,8 +1,14 @@
-# Awesome-Unstructured-Data-File-Governance
+![Awesome Unstructured Data & File Governance](assets/banner.svg)
 
-# Awesome-Unstructured-Data-File-Governance
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top Unstructured Data & File Governance Tools Ecosystem
+# 🗂️ Awesome-Unstructured-Data-File-Governance
+
+## 🚀 Top Unstructured Data & File Governance Tools Ecosystem
 
 
 
@@ -42,97 +48,60 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global unstructured data management and solutions market is estimated at **$8.9B–$35B+** (2025–2026, growing at ~15%–16% CAGR), driven by the fact that 70%–90% of enterprise data is unstructured and increasingly critical for AI/RAG pipelines. The sector is **hybrid—concentrated at the infrastructure layer** among hyperscalers (AWS, Microsoft, Google) and major data platforms, while **moderately fragmented at the tooling layer** across specialized governance, DSPM, and zero-egress storage vendors, with ongoing consolidation toward unified platforms.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Databricks Unity Catalog Volumes](https://databricks.com)**  
-
-  Governed logical volumes inside Unity Catalog providing centralized RBAC, lineage, auditing, and access management for non-tabular files.
-
-
-
-- **[Amazon S3](https://amazon.com)**  
-
-  Industry-standard cloud object storage featuring S3 Access Grants, Object Lock (WORM), Macie PII discovery, and fine-grained IAM policies.
-
-
-
-- **[Google Cloud Storage](https://google.com)**  
-
-  Managed object storage with Autoclass lifecycle governance, retention policies, Dataplex metadata discovery, and IAM/ACLs.
-
-
-
-- **[Azure Blob Storage](https://microsoft.com)**  
-
-  Scalable cloud object store offering immutable storage policies, Microsoft Purview data governance, and hierarchical namespace ACLs.
-
-
-
-- **[Cloudflare R2](https://cloudflare.com)**  
-
-  Zero-egress-fee S3-compatible object storage with fine-grained API tokens, bucket-level lifecycle rules, and edge worker integration.
-
-
-
-- **[Wasabi](https://wasabi.com)**  
-
-  Hot cloud object storage with S3 compatibility, object immutability, multi-user access control, and compliance lock features.
-
-
-
-- **[Backblaze B2](https://backblaze.com)**  
-
-  S3-compatible cloud object storage offering Object Lock, bucket-level encryption, lifecycle rules, and granular application keys.
-
-
-
-- **[Tigris](https://tigrisdata.com)**  
-
-  Globally distributed, S3-compatible object storage service designed for low-latency AI/ML workloads with automatic caching and access controls.
-
-
-
-- **[Snowflake Stages](https://snowflake.com)**  
-
-  Managed internal and external cloud storage locations governed via Snowflake RBAC, directory tables, and unstructured data file URLs.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  Enterprise data intelligence platform for discovering, classifying, and governing sensitive unstructured files across cloud buckets and file shares.
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Storage](https://google.com)** | Managed object storage with Autoclass lifecycle governance, retention policies, Dataplex metadata discovery, and IAM/ACLs. | $0.020/GB/month (Standard, US regions) | Always Free: 5 GB-months Standard storage/month (US regions) | ~$402.8B annual revenue (Alphabet, FY2025) |
+| **[Azure Blob Storage](https://microsoft.com)** | Scalable cloud object store offering immutable storage policies, Microsoft Purview data governance, and hierarchical namespace ACLs. | $0.018/GB/month (Hot tier, East US LRS) | Free Account: 5 GB LRS Blob storage for 12 months | $331.8B annual revenue (Microsoft, FY2026) |
+| **[Amazon S3](https://amazon.com)** | Industry-standard cloud object storage featuring S3 Access Grants, Object Lock (WORM), Macie PII discovery, and fine-grained IAM policies. | $0.023/GB/month (Standard, first 50 TB, US East) | $200 in AWS Free Tier credits for 6 months + 100 GB/month free data transfer out | $128.73B annual revenue (AWS, FY2025) |
+| **[Databricks Unity Catalog Volumes](https://databricks.com)** | Governed logical volumes inside Unity Catalog providing centralized RBAC, lineage, auditing, and access management for non-tabular files. | Included with Premium tier (compute billed in DBUs) | 14-day free trial with $400 in trial credits (underlying cloud infra billed separately) | $7B+ revenue run-rate / $190B valuation (Aug 2026) |
+| **[Snowflake Stages](https://snowflake.com)** | Managed internal and external cloud storage locations governed via Snowflake RBAC, directory tables, and unstructured data file URLs. | $23.00/TB/month on-demand storage + $2.00/credit (Standard) | 30-day free trial with $400 in free credits | $4.68B annual revenue (FY2026) |
+| **[Cloudflare R2](https://cloudflare.com)** | Zero-egress-fee S3-compatible object storage with fine-grained API tokens, bucket-level lifecycle rules, and edge worker integration. | $0.015/GB/month (Standard); $0 egress fees | Always Free: 10 GB-month storage, 1M Class A & 10M Class B ops/month | $2.17B annual revenue (FY2025; $3B+ run-rate Q3 2026) |
+| **[Wasabi](https://wasabi.com)** | Hot cloud object storage with S3 compatibility, object immutability, multi-user access control, and compliance lock features. | $7.99/TB/month (1 TB & 90-day minimums; $0 egress/API fees) | 30-day free trial up to 1 TB storage (no credit card required for business domains) | $1.8B valuation (Jan 2026 Series E) |
+| **[BigID](https://bigid.com)** | Enterprise data intelligence platform for discovering, classifying, and governing sensitive unstructured files across cloud buckets and file shares. | Express, Business & Enterprise tiers (scoped by data volume & modules) | Free Data Risk Assessment / scoped PoC evaluation (no self-serve sandbox) | $1B–$1.25B valuation (~$100M+ ARR) |
+| **[Tigris](https://tigrisdata.com)** | Globally distributed, S3-compatible object storage service designed for low-latency AI/ML workloads with automatic caching and access controls. | $0.015–$0.020/GB/month (Standard); $0 egress fees | Always Free: 5 GB/month storage + monthly Class A/B request allowances | $350M acquisition valuation (Dropbox, Nov 2026) |
+| **[Backblaze B2](https://backblaze.com)** | S3-compatible cloud object storage offering Object Lock, bucket-level encryption, lifecycle rules, and granular application keys. | $6.95/TB/month (free egress up to 3x stored volume) | Always Free: 10 GB/month storage | $145.8M annual revenue (FY2025; ~$178M FY2026 guidance) |
 
 
 
 
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible object storage server featuring built-in IAM policies, bucket versioning, Object Lock (WORM), and audit logging.
 
+- **[SeaweedFS](https://github.com/seaweedfs/seaweedfs)** [![GitHub stars](https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&color=white)](https://github.com/seaweedfs/seaweedfs/stargazers)  
+  Fast distributed storage system for blobs, objects, files, and data lakes with S3 API compatibility, filer governance, and O(1) disk seek.
 
-
-- **[lakeFS](https://github.com)**  
-
-  Open-source data version control system providing Git-like branching, commits, rollbacks, and CI/CD governance hooks over object storage.
-
-
-
-- **[DVC (Data Version Control)](https://github.com)**  
-
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Open-source version control system for ML datasets and large unstructured files backed by S3, GCS, Azure, or local storage.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata platform for data discovery, end-to-end lineage, data quality, and governance across structured and unstructured stores.
 
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Extensible metadata platform enabling data discovery, lineage tracking, and fine-grained governance across modern data lakes and object stores.
 
-- **[Apache Iceberg](https://github.com)**  
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Context-aware, pluggable PII detection and anonymization engine for unstructured text, documents, and images.
 
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open table format enabling ACID transactions, schema evolution, time travel, and file-level manifest governance for massive data lakes.
+
+- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+  Open-source data version control system providing Git-like branching, commits, rollbacks, and CI/CD governance hooks over object storage.
+
+- **[Oxen](https://github.com/Oxen-AI/Oxen)** [![GitHub stars](https://img.shields.io/github/stars/Oxen-AI/Oxen?style=social&color=white)](https://github.com/Oxen-AI/Oxen/stargazers)  
+  Fast, Git-like data version control tool written in Rust, built specifically for large unstructured ML datasets (images, audio, video, text).
+
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Framework to enable, monitor, and manage comprehensive data security, RBAC/ABAC policies, and auditing across Hadoop and cloud object stores.
 
 
 
@@ -289,3 +258,17 @@ Star the repo if you find it useful!
 **Made for data engineers, AI/ML practitioners, platform architects, and data governance teams.**  
 
 Let's make unstructured data management more open, auditable, and secure.
+
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Unstructured-Data-File-Governance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Unstructured-Data-File-Governance&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Unstructured-Data-File-Governance**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your data engineering and AI/ML community
+
+☕ You can also support my open-source work by buying me a coffee via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
